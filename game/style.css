@@ -1,0 +1,36 @@
+/* Sunset Ridge Grand Prix — page chrome. The game itself is the canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #14181d;
+  color: #e8ecf0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: #4c8a3f;
+  cursor: pointer;
+}
+
+.hint {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  color: #9fb4c8;
+  text-align: center;
+}
+
+#debug {
+  display: none;
+}
